@@ -1,0 +1,18 @@
+{
+  "name": "ai-dictionary-app",
+  "version": "1.0.0",
+  "description": "AI Dictionary Assistant - Website",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Build complete'",
+    "dev": "python app.py",
+    "serve": "python app.py"
+  },
+  "keywords": [
+    "dictionary",
+    "ai",
+    "website"
+  ],
+  "author": "",
+  "license": "MIT"
+}
